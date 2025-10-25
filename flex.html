@@ -1,0 +1,103 @@
+<html>
+<head>
+<title>Dota 2</title>
+<style>
+  /* Стиль для контейнера логотипа, чтобы зафиксировать в углу */
+  #logo-container {
+    position: absolute;
+    top: 10px;
+    left: 5px;
+    z-index: 1000;
+  }
+
+  /* Размер логотипа */
+  #logo-container img {
+    width: 200px;
+    height: auto;
+  }
+
+  /* Стиль для гиперссылок в строку - белый цвет и увеличенный размер */
+  .inline-links a {
+    font-size: 24px;
+    color: white;
+    text-decoration: none;
+    margin-right: 20px;
+  }
+
+  /* Hover эффект для ссылок */
+  .inline-links a:hover {
+    text-decoration: underline;
+  }
+
+  /* Новый класс для блока с изображением и текстом */
+  .agility-section {
+    display: flex;
+    align-items: flex-start; /* Выровнять по верху */
+    margin-top: 20px;
+  }
+
+  .agility-image {
+    flex: 0 0 auto;
+    margin-right: 20px;
+  }
+
+  .agility-image img {
+    max-width: 1250px;
+    height: auto;
+  }
+
+  .agility-text {
+    flex: 1;
+    color: Black; /* Исправлено: убрать кавычки */
+    font-family: Arial, sans-serif;
+    font-size: 16.7px; /* уменьшено до 16px */
+    vertical-align: top;
+  }
+</style>
+</head>
+<body background="background.jpg">
+
+<!-- Контейнер логотипа в углу -->
+<div id="logo-container">
+  <a href="index.html">
+    <img src="logo.jpg" alt="Логотип">
+  </a>
+</div>
+
+<font color="#4169E1" size="7">
+<center>
+<h1>Ловкость</h1>
+</center>
+</font>
+
+<!-- Блок с изображением и характеристиками -->
+<div class="agility-section">
+  <!-- Картинка слева -->
+  <div class="agility-image">
+    <img src="agility.jpg" alt="Герои ловкости">
+  </div>
+  <!-- Текст справа -->
+  <div class="agility-text">
+    <p>В Dota 2 термин «ловкач» обычно используется для описания героев, обладающих высокой мобильностью, способных быстро перемещаться по карте, уклоняться от вражеских атак или делать быстрые рывки для нападения или ухода. Эти герои часто обладают умениями, которые позволяют им уклоняться, телепортироваться, быстро атаковать или избегать урона.</p>
+    <h3>Характеристики героев "ловкачей"</h3>
+    <ul>
+      <li><strong>Скорость атаки:</strong> Герои-ловкачи имеют высокую скорость атаки, а их урон зависит от атрибута "ловкость".</li>
+      <li><strong>Ближний бой:</strong> Многие герои-ловкачи отлично проявляют себя в ближнем бою. Иногда они могут быть инициаторами драк, а так же могут быстро выключить вражеских саппортов.</li>
+      <li><strong>Мобильность:</strong> Большинство героев-ловкачей обладают более высокой скоростью передвижения, что позволяет им быстро присоединиться к команде во время файта. Также это даёт преимущество в скорости фарма.</li>
+    </ul>
+  </div>
+</div>
+
+<font color="black" size="6">
+    <b style="margin-left: 17%;">Герои "Ловкачи"</b>
+</font>
+
+<!-- Ссылки в строку -->
+<div class="inline-links" style="text-align: center; margin-top: 40px;">
+  <a href="strenght.html">Сила</a>
+  <a href="flex.html">Ловкость</a>
+  <a href="int.html">Интеллект</a>
+</div>
+
+</body>
+</html>

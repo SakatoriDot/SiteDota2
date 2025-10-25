@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+    <title>Dota 2</title>
+    <style>
+        /* Импорт шрифта с Google Fonts */
+        @import url('https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap');
+        
+        /* Базовый шрифт для всей страницы */
+        body {
+            font-family: 'Roboto', Arial, sans-serif;
+            background-image: url('background.jpg');
+            margin: 0;
+            padding: 0;
+        }
+
+        /* Стиль для контейнера логотипа */
+        #logo-container {
+            position: absolute;
+            top: 10px;
+            left: 5px;
+            z-index: 1000;
+        }
+        
+        #logo-container img {
+            width: 200px;
+            height: auto;
+        }
+
+        /* Стиль для гиперссылок */
+        .inline-links a {
+            font-size: 24px;
+            color: white;
+            text-decoration: none;
+            margin-right: 20px;
+            font-family: 'Roboto', Arial, sans-serif;
+        }
+        
+        .inline-links a:hover {
+            text-decoration: underline;
+        }
+
+        /* Стиль для правого верхнего угла */
+        #top-right-gif {
+            position: absolute;
+            top: 10px;
+            right: 10px;
+            z-index: 1100;
+        }
+        
+        #top-right-gif img {
+            width: 200px;
+            height: auto;
+        }
+
+        /* Стили для текста */
+        .main-title {
+            color: #4169E1;
+            text-align: center;
+            font-size: 2.5em;
+            margin-top: 60px;
+        }
+
+        .text-large {
+            color: white;
+            font-size: 1.2em;
+            text-align: center;
+        }
+
+        .text-medium {
+            color: white;
+            font-size: 1em;
+            text-align: left;
+            margin: 20px;
+        }
+
+        .pool-title {
+            color: black;
+            text-align: center;
+            font-size: 1.5em;
+            margin-top: 30px;
+        }
+
+        .links-container {
+            text-align: center;
+            margin-top: 40px;
+            padding: 20px;
+        }
+    </style>
+</head>
+<body>
+
+<!-- Контейнер гифки в правом верхнем углу -->
+<div id="top-right-gif">
+    <img src="123.gif" alt="Анимация">
+</div>
+
+<!-- Контейнер логотипа в углу -->
+<div id="logo-container">
+    <a href="index.html">
+        <img src="logo.jpg" alt="Логотип">
+    </a>
+</div>
+
+<!-- Заголовок -->
+<h1 class="main-title">Герои Dota 2</h1>
+
+<!-- Остальной контент -->
+<div class="text-large">
+    <p>В доте очень много героев. Базовой механникой игры они делятся по харрактеристикам: "Сила", "Ловкость" и "Интеллект".</p>
+</div>
+
+<div class="text-medium">
+    <p>От выбора героя в начале каждой игры зависит многое. Многие герои сильны, но у каждого есть свои "заклятые враги". Например, герой Shadow Fiend хорошо отстоит линию против Faceless Void'а, но против антимага будет сложнее, так как он сжигает ману ударами. Прежде чем выбрать героя, профессиональные игроки советуют посмотреть, каких героев выбрала противоположная команда.</p>
+</div>
+
+<center>
+    <img src="heroes1.jpg" alt="Герои Dota 2">
+</center>
+
+<div class="pool-title">
+    <b>Пул героев в Dota 2</b>
+</div>
+
+<!-- Ссылки в строку -->
+<div class="links-container">
+    <div class="inline-links">
+        <a href="strenght.html">Сила</a>
+        <a href="flex.html">Ловкость</a>
+        <a href="int.html">Интеллект</a>
+        <a href="pers.docx" target="_blank">Список персонажей</a>
+        <a href="skills.xlsx" target="_blank">Способности</a>
+    </div>
+</div>
+
+</body>
+</html>

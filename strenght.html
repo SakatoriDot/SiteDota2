@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Dota 2 - Сила</title>
+    <style>
+        /* Стиль для контейнера логотипа, чтобы зафиксировать в углу */
+        #logo-container {
+            position: absolute;
+            top: 10px;
+            left: 5px;
+            z-index: 1000;
+        }
+
+        /* Размер логотипа */
+        #logo-container img {
+            width: 200px;
+            height: auto;
+        }
+
+        /* Стиль для гиперссылок в строку - белый цвет и увеличенный размер */
+        .inline-links a {
+            font-size: 24px;
+            color: white;
+            text-decoration: none;
+            margin-right: 20px;
+        }
+
+        /* Hover эффект для ссылок */
+        .inline-links a:hover {
+            text-decoration: underline;
+        }
+
+        /* Новый класс для блока с изображением и текстом */
+        .agility-section {
+            display: flex;
+            align-items: flex-start;
+            margin-top: 20px;
+        }
+
+        .agility-image {
+            flex: 0 0 auto;
+            margin-right: 20px;
+        }
+
+        .agility-image img {
+            max-width: 1250px;
+            height: auto;
+        }
+
+        .agility-text {
+            flex: 1;
+            color: Black;
+            font-family: Arial, sans-serif;
+            font-size: 16.7px;
+            vertical-align: top;
+        }
+    </style>
+</head>
+<body background="background.jpg">
+
+<!-- Контейнер логотипа в углу -->
+<div id="logo-container">
+    <a href="index.html">
+        <img src="logo.jpg" alt="Логотип">
+    </a>
+</div>
+
+<font color="#4169E1" size="7">
+<center>
+<h1>Сила</h1>
+</center>
+</font>
+
+<!-- Блок с изображением и характеристиками -->
+<div class="agility-section">
+    <!-- Картинка слева -->
+    <div class="agility-image">
+        <img src="str.jpg" alt="Герои силы">
+    </div>
+    <!-- Текст справа -->
+    <div class="agility-text">
+        <p>Они имеют больше максимального здоровья и лучше восстанавливают его, что делает их идеальными для роли инициаторов и танков, принимающих на себя урон противника. Герои силы часто сбалансированы и полезны на всех этапах игры.</p>
+        <h3>Характеристики героев силы:</h3>
+        <ul>
+            <li><strong>Выживаемость:</strong> Герои силы имеют большой запас здоровья и регенерацию, что позволяет им выдерживать большой урон.</li>
+            <li><strong>Ближний бой:</strong> Многие герои силы отлично проявляют себя в ближнем бою, нанося высокий урон.</li>
+            <li><strong>Контроль:</strong> Некоторые герои силы обладают способностями, которые позволяют контролировать противников, например, оглушать или замедлять их.</li>
+            <li><strong>Атрибут:</strong> Герои силы могут получать бонусы к силе, что увеличивает их живучесть и урон.</li>
+        </ul>
+    </div>
+</div>
+
+<font color="black" size="6">
+    <b style="margin-left: 17%;">Герои "Силовики"</b>
+</font>
+
+<!-- Ссылки в строку -->
+<div class="inline-links" style="text-align: center; margin-top: 40px;">
+    <a href="strenght.html">Сила</a>
+    <a href="flex.html">Ловкость</a>
+    <a href="int.html">Интеллект</a>
+</div>
+
+</body>
+</html>
